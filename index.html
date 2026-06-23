@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loan Calculatore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2 id="heading">Loan Calculatore</h2>
+        <div id="inner-con">
+            <label for="loanamount" class="loanamt">Loan Amount</label>
+            <input type="number" step="0.00" id="loanamount" title="Loan Amount" placeholder="e.g. 10000">
+
+            <label for="Interestrate" class="loanamt">Interest Rate %</label>
+            <input type="number" step="0.00" id="Interestrate" title="Interest Rate %" placeholder="e.g. 5.5">
+
+            <label for="months" class="loanamt">Months to pay</label>
+            <input type="number" step="0.00" id="months" title="Months to pay" placeholder="e.g. 12">
+        </div>
+        <button id="calculate" onclick="calculate()">Calculate</button>
+        <p id="result"></p>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
